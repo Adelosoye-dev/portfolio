@@ -31,20 +31,20 @@ export function Hero() {
           keeps its contrast without dimming the whole scene. */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 -z-[5] bg-[radial-gradient(46%_34%_at_50%_50%,rgb(10_12_16/0.88),rgb(10_12_16/0.55)_55%,transparent_75%)]"
+        className="pointer-events-none absolute inset-0 -z-[5] bg-[radial-gradient(95%_42%_at_50%_50%,rgb(10_12_16/0.9),rgb(10_12_16/0.7)_60%,transparent_100%)] sm:bg-[radial-gradient(46%_34%_at_50%_50%,rgb(10_12_16/0.88),rgb(10_12_16/0.55)_55%,transparent_75%)]"
       />
 
       {/* Fills the space under the sticky 4rem header, so the backdrop
           scene is centred on what the visitor actually sees. */}
-      <Container className="flex min-h-[calc(100svh-4rem)] flex-col items-center justify-center py-24 text-center">
+      <Container className="flex min-h-[calc(100svh-4rem)] flex-col items-center justify-center py-16 text-center sm:py-24">
         <p className="text-accent font-mono text-xs tracking-[0.25em] uppercase lg:text-sm">
           {siteConfig.role}
         </p>
-        <h1 className="mt-5 max-w-2xl text-4xl font-semibold tracking-tight sm:text-6xl lg:max-w-4xl lg:text-6xl">
+        <h1 className="mt-5 max-w-2xl text-3xl font-semibold text-balance min-[380px]:text-4xl tracking-tight sm:text-6xl lg:max-w-4xl lg:text-6xl">
           {/* I build interfaces that hold a lot of state. */}
           Have a product with complex state and a deadline? That is the work I like most.
         </h1>
-        <p className="text-muted mt-6 max-w-xl text-lg lg:max-w-2xl lg:text-xl">
+        <p className="text-foreground/75 mt-6 max-w-xl text-base text-pretty sm:text-lg lg:max-w-2xl lg:text-xl">
           {siteConfig.description}
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-3">

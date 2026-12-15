@@ -25,7 +25,7 @@ export function Experience() {
             />
             <p
               className={`font-mono text-xs lg:text-sm ${
-                current ? "text-active" : "text-muted/70"
+                current ? "text-active" : "text-muted"
               }`}
             >
               {role.period}

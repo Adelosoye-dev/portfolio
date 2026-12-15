@@ -6,12 +6,12 @@ export function Contact() {
     <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
       <div>
         <p className="max-w-xl text-xl font-medium tracking-tight sm:text-2xl lg:max-w-2xl lg:text-3xl">
-          complex state? Strange edge cases?  Tight deadline? Perfect.
+          Complex state? Strange edge cases? Tight deadline? Perfect.
         </p>
 
         <dl className="mt-10 grid gap-6 sm:grid-cols-2">
           <div>
-            <dt className="text-muted/70 font-mono text-xs tracking-[0.2em] uppercase lg:text-sm">
+            <dt className="text-muted font-mono text-xs tracking-[0.2em] uppercase lg:text-sm">
               Email
             </dt>
             <dd className="mt-2">
@@ -24,7 +24,7 @@ export function Contact() {
             </dd>
           </div>
           <div>
-            <dt className="text-muted/70 font-mono text-xs tracking-[0.2em] uppercase lg:text-sm">
+            <dt className="text-muted font-mono text-xs tracking-[0.2em] uppercase lg:text-sm">
               Based in
             </dt>
             <dd className="mt-2 text-sm lg:text-base">{siteConfig.location}</dd>
@@ -32,12 +32,17 @@ export function Contact() {
         </dl>
       </div>
 
-      <ButtonAnchor href={`mailto:${siteConfig.email}`} className="w-fit">
-        Let&rsquo;s work together
-        <span aria-hidden className="ml-2">
-          &rarr;
-        </span>
-      </ButtonAnchor>
+      <div className="flex flex-wrap gap-3 lg:flex-col lg:items-stretch">
+        <ButtonAnchor href={`mailto:${siteConfig.email}`}>
+          Let&rsquo;s work together
+          <span aria-hidden className="ml-2">
+            &rarr;
+          </span>
+        </ButtonAnchor>
+        <ButtonAnchor href={siteConfig.resume} variant="ghost" download>
+          Download CV
+        </ButtonAnchor>
+      </div>
     </div>
   );
 }

@@ -118,7 +118,7 @@ function ProjectCover({
 
 export function ProjectList({ projects }: { projects: Project[] }) {
   return (
-    <ul className="space-y-20 sm:space-y-28 lg:space-y-32">
+    <ul className="space-y-16 sm:space-y-28 lg:space-y-32">
       {projects.map((project, index) => (
         <ProjectRow key={project.slug} project={project} index={index} />
       ))}

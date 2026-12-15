@@ -13,14 +13,14 @@ export function Footer() {
             {siteConfig.role} &middot; &copy; {new Date().getFullYear()}
           </p>
         </div>
-        <ul className="flex gap-6">
+        <ul className="-my-2 flex gap-6">
           {siteConfig.social.map((item) => (
             <li key={item.label}>
               <a
                 href={item.href}
                 target="_blank"
                 rel="noreferrer"
-                className="text-muted hover:text-foreground text-sm transition-colors lg:text-[20px]"
+                className="text-muted hover:text-foreground inline-block py-2 text-sm transition-colors lg:text-[20px]"
               >
                 {item.label}
               </a>
@@ -29,7 +29,7 @@ export function Footer() {
           <li>
             <a
               href={`mailto:${siteConfig.email}`}
-              className="text-muted hover:text-foreground text-sm transition-colors lg:text-[20px]"
+              className="text-muted hover:text-foreground inline-block py-2 text-sm transition-colors lg:text-[20px]"
             >
               Email
             </a>

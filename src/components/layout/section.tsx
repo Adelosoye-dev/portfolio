@@ -13,7 +13,7 @@ type SectionProps = {
 };
 
 /**
- * A numbered page section. `scroll-mt` clears the sticky 4rem header when
+ * A numbered page section. `scroll-mt` clears the sticky header when
  * the nav jumps here.
  */
 export function Section({
@@ -27,7 +27,7 @@ export function Section({
     <section
       id={id}
       className={cn(
-        "border-muted/10 scroll-mt-20 border-t py-20 sm:py-28 lg:py-32",
+        "border-muted/10 scroll-mt-20 border-t py-16 sm:py-28 lg:py-32",
         className,
       )}
     >
@@ -40,7 +40,7 @@ export function Section({
             {title}
           </h2>
         </div>
-        <div className="mt-12 lg:mt-16">{children}</div>
+        <div className="mt-8 sm:mt-12 lg:mt-16">{children}</div>
       </Container>
     </section>
   );
