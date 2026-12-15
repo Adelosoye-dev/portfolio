@@ -4,7 +4,7 @@
 export const about = {
   /** Path under /public. Drop a portrait in and it replaces the placeholder. */
   portrait: undefined as string | undefined,
-  lead: "I'm a frontend engineer with over three years of experience building production web applications, primarily with React, Next.js and TypeScript.",
+  lead: "I'm a frontend engineer who builds production web applications, primarily with React, Next.js and TypeScript.",
   paragraphs: [
     "I've worked across different types of products, including AI-powered platforms, administrative systems, financial workflows and content platforms. In my current and recent roles, I've worked heavily on reusable component architecture, API integration, server-state management and complex workflows.",
     "One area I've particularly developed is building interfaces where there is a lot of application state and business logic. For example, I've worked on financial transaction consoles involving users, invoices, financing, approvals and KYC/KYB workflows.",

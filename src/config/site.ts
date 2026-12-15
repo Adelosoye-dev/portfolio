@@ -8,7 +8,7 @@ export const siteConfig = {
   monogram: "OA",
   role: "Frontend Engineer",
   description:
-    "Frontend engineer with 3+ years building production web applications in React, Next.js and TypeScript — AI platforms, admin systems and financial workflows.",
+    "Frontend engineer who builds production web applications in React, Next.js and TypeScript — AI platforms, admin systems and financial workflows.",
   /** Used to build canonical and Open Graph URLs. Update if the domain changes. */
   url: "https://portfolio-self-psi-02l2fmumox.vercel.app",
   email: "Adelosoyeolajumoke9@gmail.com",
